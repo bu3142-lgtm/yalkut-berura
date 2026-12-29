@@ -1,7 +1,7 @@
 {
  "original_repo": "bu3142-lgtm/mishna-berura",
- "original_commit": "aa5a95e4cec4c6480a1d73f9c6ca655a108c66ee",
- "original_commit_date": "2026-12-28T16:52:37+02:00",
+ "original_commit": "3c7affd1f4256dd2bd1162fa941a8adc47063fc5",
+ "original_commit_date": "2026-12-28T20:32:46+02:00",
  "files": {
   "content.json": "d1e500e8892a65066f7efa9f1f5f0e89fb65e519e11a77b66c985ee7b678b824",
   "content1.json": "51e22b539f1eed156376eea737db80b00fc22bd9f52ffe41f9ad0695d3600359",
@@ -258,7 +258,7 @@
   "content325.json": "5d136f6726428a5102de92213d2b73d95ce22f052242b858e87f6ca900118fa1",
   "content326.json": "eb9470e081649cf632e821b573db4a6e0a96e838ae7efab5a224f73a523f9cf5",
   "content327.json": "047cd0f310754be0223606a20007a9f436d5c9f024743bd33868681f19d6b947",
-  "content328.json": "8e5bb0f9cb5b57112a9c746f9f8395e87d161f857a9d93598f2722f5f894a49a",
+  "content328.json": "6dfa780885529e444d296b337df4faa5e1e2f0aadff177a8077d93ac8f413356",
   "content329.json": "ab8ebd6abbbf77161f44624f3be3e16e5f495c3fc997e35f8dbeb3277500311a",
   "content33.json": "b211bd2f2baed798f06402447ad71e8663b39690bf134eeec25541b4a063bd07",
   "content330.json": "821192e0f2c034ee6541ff3497c82d2617abd6383cbc480d1b9db370ba58f122",
